@@ -1,4 +1,4 @@
-```markdown
+
 # Fine-Grained Dog Breed Identification using Deep Transfer Learning
 
 This repository contains a complete, end-to-end Deep Learning pipeline built with **TensorFlow / Keras** to classify images of dogs into **120 unique breeds** using the Kaggle [Dog Breed Identification Dataset](https://www.kaggle.com/c/dog-breed-identification).
@@ -62,4 +62,4 @@ Evaluating the final model using a **$120 \times 120$ Confusion Matrix** highlig
 3. **ResNet50 Fine-Tuning**: Unfreezing top 15 layers and training with a conservative learning rate ($LR=10^{-5}$) to prevent catastrophic forgetting.
 4. **EfficientNetV2S Optimization**: Training an EfficientNet-based classifier and fine-tuning its top 30 layers with early stopping to achieve **84.92%** accuracy.
 5. **Evaluation**: Generating prediction vectors, mapping classification mappings, plotting confusion heatmaps, and identifying top breed confusion profiles.
-```
+
